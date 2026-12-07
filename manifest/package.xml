@@ -8,6 +8,7 @@
 		<members>cpPurchaseDetail</members>
 		<members>cpPurchasesList</members>
 		<members>cpPurchasesPage</members>
+		<members>cpSpaSignature</members>
 		<name>LightningComponentBundle</name>
 	</types>
 	<version>68.0</version>
